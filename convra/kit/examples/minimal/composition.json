@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "size": [1080, 1920],
+  "accent": "#FF6A00",
+  "background": "#111111",
+  "footage": { "cam": "assets/video/cam.mp4" },
+  "timing": "timing.json",
+  "blocks": [
+    { "component": "captions", "at": 0 },
+    { "component": "segmentFlash", "at": 0 },
+    { "component": "heroWords", "at": 0.1, "until": "E:a", "props": { "top": "AI", "left": "兩個", "right": "一起" } },
+    { "component": "stepRoad", "at": "S:b", "until": "E:b", "props": { "steps": ["丟給它", "挑毛病"], "active": 0 } },
+    { "component": "chat", "at": "S:b", "until": "E:b", "props": { "me": "幫我寫三個標題", "ai": "好,這是三個版本" } },
+    { "component": "lowerThird", "at": "S:c", "until": "E:c", "props": { "name": "Mia", "role": "品牌主持人" } },
+    { "component": "commentCta", "at": "C:c:0", "until": "E:c", "props": { "keyword": "一起用", "reply": "私訊給你了" } }
+  ]
+}

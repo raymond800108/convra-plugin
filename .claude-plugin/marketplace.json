@@ -1,0 +1,15 @@
+{
+  "name": "convra",
+  "description": "Convra 官方 Claude Code 外掛 —— 一人行銷部:商品照、輪播、剪片、發文。",
+  "owner": {
+    "name": "Convra",
+    "email": "support@convra.net"
+  },
+  "plugins": [
+    {
+      "name": "convra",
+      "source": "./convra",
+      "description": "Convra 官方 Claude Code 外掛:從一個想法到 IG 草稿 —— 企劃、你自己的 AI 主持人、生影片與旁白、毛玻璃動畫剪輯,還有商品照、輪播、講話片自動剪。用你的 Convra 帳號和點數。"
+    }
+  ]
+}
