@@ -43,6 +43,9 @@ Call `convra.account.status`.
   > 重新連一次,權限全部勾著,好了跟我說。
 
   Then call `convra.account.status` again. When it is empty, go to step 3.
+- If `missingForPlugin` is empty but `convra.host.plan` or `convra.voice.generate` is
+  not among your tools, the permissions are fine and this conversation holds an old
+  tool list (common after a Convra update) — say the old-tool-list line below.
 - Reconnected and a Convra tool is **still** missing, or a tool rejects arguments
   its description lists (for example `confirm`): this conversation is holding an old
   tool list. Say:

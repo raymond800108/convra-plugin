@@ -1,6 +1,6 @@
 {
   "name": "convra",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Convra for Claude Code — make content at the level of Convra's own account, paid in Convra credits: /convra:host-reel (one command: a 30-second AI-host reel to an Instagram draft, made the same way every time), /convra:create (idea or reference reel → plan, script, storyboard, quote), /convra:host (your fictional AI host), /convra:film (host takes, b-roll, voice-over, auto-checked), /convra:finish (cut, captions, frosted-glass motion, mix, Instagram export), plus /convra:setup, /convra:shoot, /convra:carousel, /convra:edit and /convra:post.",
   "author": {
     "name": "Convra",

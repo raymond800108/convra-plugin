@@ -83,3 +83,11 @@ test("host and film: a proof film never uses the product as a generation referen
 test("host: the voice line is asked and saved with the character", () => {
   assert.match(md("host"), /`voice`/);
 });
+
+// An old tool list survives a deploy: missingForPlugin only checks permissions, so it
+// can be empty while a tool the skill needs is absent from this conversation.
+for (const [name, tool] of [["setup", "convra.host.plan"], ["host-reel", "convra.host.plan"], ["film", "convra.voice.generate"]]) {
+  test(`${name}: missingForPlugin empty but ${tool} absent → a new conversation`, () => {
+    assert.match(md(name), new RegExp(`\`missingForPlugin\` is empty but \`${tool.replace(/\./g, "\\.")}\``));
+  });
+}

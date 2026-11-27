@@ -27,8 +27,8 @@ test("plugin.json version matches the newest CHANGELOG heading", () => {
   assert.equal(first, version);
 });
 
-test("plugin.json is 1.1.0 and names the new commands", () => {
+test("plugin.json is 1.1.1 and names the new commands", () => {
   const p = JSON.parse(read("../.claude-plugin/plugin.json"));
-  assert.equal(p.version, "1.1.0");
+  assert.equal(p.version, "1.1.1");
   for (const c of ["/convra:host-reel", "/convra:create", "/convra:host", "/convra:film", "/convra:finish"]) assert.ok(p.description.includes(c), c);
 });

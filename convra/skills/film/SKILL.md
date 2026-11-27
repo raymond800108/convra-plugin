@@ -26,6 +26,9 @@ write in another. Short messages.
 - If a tool is missing, `convra.account.status` → `missingForPlugin` → reconnect
   (`/mcp` → convra → Authenticate). If a tool's schema looks wrong (for example
   `confirm` is rejected), suggest a new conversation; long chats keep an old tool list.
+  If `missingForPlugin` is empty but `convra.voice.generate` (or another Convra tool
+  this skill uses) is not among your tools, the list is old too: ask for a new
+  conversation.
 
 ## Mode 1 — host talking, native voice (explainers)
 

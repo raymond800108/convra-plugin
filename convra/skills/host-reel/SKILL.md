@@ -35,6 +35,9 @@ Short messages, one question at a time.
 - A missing Convra tool → `convra.account.status`; if `missingForPlugin` is not
   empty, the user reconnects (輸入 `/mcp` → convra → Authenticate,權限全部勾選);
   if a tool rejects arguments its description lists, start a new conversation.
+  If `missingForPlugin` is empty but `convra.host.plan` (or another Convra tool this
+  skill uses) is not among your tools, this conversation holds an old tool list:
+  「這個對話記住的是舊的工具清單。請開一個新對話,再輸入 `/convra:host-reel`。」
 
 ## 0. Before anything is spent (free)
 
